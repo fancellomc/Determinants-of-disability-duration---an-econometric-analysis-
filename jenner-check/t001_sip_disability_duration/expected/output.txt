@@ -1,0 +1,713 @@
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.SIP               Observations          60
+                          Member Type          DATA                   Variables             22
+                          Engine               PARQUET                Indexes               0
+                          Created              12/06/2026 15:50:52    Deleted Observations  0
+                          Last Modified        12/06/2026 15:50:52    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+ Filename           /tmp/work/r_b4f61f8a1dad42f0ab679372ce90d780/work/3a1decd6-01b6-4e22-a3eb-3513793b6ae3/sip.parquet
+ Release Created    1.5.135
+ Host Created       LINUX
+ Inode Number       14867342
+ Access Permission  rw-r--r--
+ File Size (bytes)  14827
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                         #    Variable               Type    Len
+
+                                        21    activite_stimu         Num       8
+                                        20    agenq                  Num       8
+                                        18    duree_chomage          Num       8
+                                         2    duree_handi            Num       8
+                                        10    eabrui                 Char      1
+                                        15    eacol                  Char      1
+                                         7    eadepl                 Char      1
+                                        11    eaenv                  Char      1
+                                         9    eaexi                  Char      1
+                                        14    eafam                  Char      1
+                                         8    eairre                 Char      1
+                                        12    ealati                 Char      1
+                                        13    eapeur                 Char      1
+                                        17    fnelev                 Num       8
+                                         4    fnivdip                Char      1
+                                         5    fsitua                 Char      1
+                                         1    ident_ind              Num       8
+                                        22    maladies_chroniques    Num       8
+                                         3    sexenq                 Char      1
+                                         6    sq3g                   Char      1
+                                        19    zremen                 Num       8
+                                        16    zspo_1                 Num       8
+
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              sexenq    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               40       66.67            40        66.67
+                              2               20       33.33            60       100.00
+
+                                                                  Cumulative    Cumulative
+                              fnivdip    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              1                12       20.00            12        20.00
+                              2                 9       15.00            21        35.00
+                              3                15       25.00            36        60.00
+                              4                15       25.00            51        85.00
+                              5                 9       15.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              fsitua    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               18       30.00            18        30.00
+                              2               12       20.00            30        50.00
+                              3               18       30.00            48        80.00
+                              4               12       20.00            60       100.00
+
+                                                                Cumulative    Cumulative
+                               sq3g    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                               1             21       35.00            21        35.00
+                               2             19       31.67            40        66.67
+                               3             20       33.33            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              eadepl    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               18       30.00            18        30.00
+                              2               12       20.00            30        50.00
+                              3               16       26.67            46        76.67
+                              4               14       23.33            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              eairre    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               15       25.00            15        25.00
+                              2               14       23.33            29        48.33
+                              3               16       26.67            45        75.00
+                              4               15       25.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                               eaexi    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               1              14       23.33            14        23.33
+                               2              16       26.67            30        50.00
+                               3              19       31.67            49        81.67
+                               4              11       18.33            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              eabrui    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               15       25.00            15        25.00
+                              2               14       23.33            29        48.33
+                              3               15       25.00            44        73.33
+                              4               16       26.67            60       100.00
+
+                                                                 Cumulative    Cumulative
+                               eaenv    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               1              20       33.33            20        33.33
+                               2              13       21.67            33        55.00
+                               3              12       20.00            45        75.00
+                               4              15       25.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              ealati    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               17       28.33            17        28.33
+                              2               13       21.67            30        50.00
+                              3               18       30.00            48        80.00
+                              4               12       20.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              eapeur    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              1               18       30.00            18        30.00
+                              2               16       26.67            34        56.67
+                              3               14       23.33            48        80.00
+                              4               12       20.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                               eafam    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               1               9       15.00             9        15.00
+                               2              13       21.67            22        36.67
+                               3              15       25.00            37        61.67
+                               4              11       18.33            48        80.00
+                               5              12       20.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                               eacol    Frequency     Percent     Frequency      Percent
+                               ----------------------------------------------------------
+                               1              14       23.33            14        23.33
+                               2              15       25.00            29        48.33
+                               3               9       15.00            38        63.33
+                               4              12       20.00            50        83.33
+                               5              10       16.67            60       100.00
+
+                                                                     Cumulative    Cumulative
+                          activite_stimu    Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                                       0          24       40.00            24        40.00
+                                       1          36       60.00            60       100.00
+
+                                                                     Cumulative    Cumulative
+                           duree_chomage    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                                       0           8       13.33             8        13.33
+                                       1          20       33.33            28        46.67
+                                       2           8       13.33            36        60.00
+                                       3          10       16.67            46        76.67
+                                       4           8       13.33            54        90.00
+                                       5           6       10.00            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              fnelev    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   0          10       16.67            10        16.67
+                                   1          10       16.67            20        33.33
+                                   2          10       16.67            30        50.00
+                                   3          10       16.67            40        66.67
+                                   4          20       33.33            60       100.00
+
+                                                                 Cumulative    Cumulative
+                              zspo_1    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                                   0          30       50.00            30        50.00
+                                   1          30       50.00            60       100.00
+
+                                                                        Cumulative    Cumulative
+                        maladies_chroniques    Frequency     Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                                          0          15       25.00            15        25.00
+                                          1          45       75.00            60       100.00
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                    Cumulative    Cumulative
+                            duree_handi    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                                      2           1        1.67             1         1.67
+                                      3           2        3.33             3         5.00
+                                      4           1        1.67             4         6.67
+                                      5           1        1.67             5         8.33
+                                      7           1        1.67             6        10.00
+                                    7.5           1        1.67             7        11.67
+                                      8           1        1.67             8        13.33
+                                    9.5           1        1.67             9        15.00
+                                     10           1        1.67            10        16.67
+                                     11           1        1.67            11        18.33
+                                   11.5           1        1.67            12        20.00
+                                     12           2        3.33            14        23.33
+                                     13           1        1.67            15        25.00
+                                     14           1        1.67            16        26.67
+                                     15           2        3.33            18        30.00
+                                   16.5           1        1.67            19        31.67
+                                     17           2        3.33            21        35.00
+                                     19           2        3.33            23        38.33
+                                   20.5           1        1.67            24        40.00
+                                     21           2        3.33            26        43.33
+                                     22           1        1.67            27        45.00
+                                     23           1        1.67            28        46.67
+                                     24           2        3.33            30        50.00
+                                     25           1        1.67            31        51.67
+                                   25.5           1        1.67            32        53.33
+                                     26           1        1.67            33        55.00
+                                   27.5           1        1.67            34        56.67
+                                     28           1        1.67            35        58.33
+                                     29           1        1.67            36        60.00
+                                   29.5           1        1.67            37        61.67
+                                     31           1        1.67            38        63.33
+                                     32           1        1.67            39        65.00
+                                     33           2        3.33            41        68.33
+                                     34           1        1.67            42        70.00
+                                     35           1        1.67            43        71.67
+                                     36           1        1.67            44        73.33
+                                   36.5           1        1.67            45        75.00
+                                     37           2        3.33            47        78.33
+                                     38           1        1.67            48        80.00
+                                   38.5           1        1.67            49        81.67
+                                     39           1        1.67            50        83.33
+                                   9999          10       16.67            60       100.00
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  zremen
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean                   1978.5    Sum Observations        118710
+                            Std Deviation      735.632496    Variance            541155.169
+                            Skewness           0.15240696    Kurtosis            -1.2430416
+                            Uncorrected SS      266795890    Corrected SS          31928155
+                            Coeff Variation     37.181324    Std Error Mean      94.9697469
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1978.500     Std Deviation          735.63250
+                                 Median   1930.500     Variance                  541155
+                                 Mode           .      Range                       2431
+                                                       Interquartile Range         1284
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  20.83295    Pr > |t|    <.0001
+                                    Sign           M        30    Pr >= |M|   <.0001
+                                    Signed Rank    S       915    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      3266.0
+                                                99%           3266.0
+                                                95%           3163.5
+                                                90%           3026.5
+                                                75% Q3        2615.5
+                                                50% Median    1930.5
+                                                25% Q1        1331.0
+                                                10%           1023.0
+                                                5%             920.0
+                                                1%             835.0
+                                                0% Min         835.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              835        55      3095        35
+                                              869        37      3129        17
+                                              903        19      3198        54
+                                              937         1      3232        36
+                                              972        56      3266        18
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  agenq
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean               41.8333333    Sum Observations          2510
+                            Std Deviation      10.2744816    Variance            105.564972
+                            Skewness           0.04727536    Kurtosis            -1.2399114
+                            Uncorrected SS         111230    Corrected SS        6228.33333
+                            Coeff Variation    24.5605137    Std Error Mean      1.32642987
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     41.83333     Std Deviation           10.27448
+                                 Median   41.50000     Variance               105.56497
+                                 Mode     26.00000     Range                   34.00000
+                                                       Interquartile Range     18.00000
+
+     Note: The mode displayed is the smallest of 25 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  31.53829    Pr > |t|    <.0001
+                                    Sign           M        30    Pr >= |M|   <.0001
+                                    Signed Rank    S       915    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        59.0
+                                                99%             59.0
+                                                95%             58.0
+                                                90%             56.0
+                                                75% Q3          50.5
+                                                50% Median      41.5
+                                                25% Q1          32.5
+                                                10%             28.0
+                                                5%              26.5
+                                                1%              25.0
+                                                0% Min          25.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               25        35        57        34
+                                               26        47        58        11
+                                               26        12        58        46
+                                               27        59        59        23
+                                               27        24        59        58
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  duree_handi
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean               1684.11667    Sum Observations        101047
+                            Std Deviation      3749.92305    Variance            14061922.9
+                            Skewness           1.83502303    Kurtosis            1.41337313
+                            Uncorrected SS      999828389    Corrected SS         829653452
+                            Coeff Variation     222.66409    Std Error Mean      484.112985
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1684.117     Std Deviation               3750
+                                 Median     24.500     Variance                14061923
+                                 Mode     9999.000     Range                       9997
+                                                       Interquartile Range     23.25000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.478768    Pr > |t|    0.0010
+                                    Sign           M        30    Pr >= |M|   <.0001
+                                    Signed Rank    S       915    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     9999.00
+                                                99%          9999.00
+                                                95%          9999.00
+                                                90%          9999.00
+                                                75% Q3         36.75
+                                                50% Median     24.50
+                                                25% Q1         13.50
+                                                10%             7.25
+                                                5%              3.50
+                                                1%              2.00
+                                                0% Min          2.00
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                2        38      9999        36
+                                                3        47      9999        42
+                                                3         9      9999        48
+                                                4        56      9999        54
+                                                5        27      9999        60
+
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     5
+
+                                                   The CORR Procedure
+
+            9  Variables:  eabrui_n eacol_n  eadepl_n eaenv_n  eaexi_n  eafam_n  ealati_n eairre_n eapeur_n
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     eabrui_n        60     2.53333     1.14191   152.00000     1.00000     4.00000
+                     eacol_n         60     2.81667     1.43198   169.00000     1.00000     5.00000
+                     eadepl_n        60     2.43333     1.15519   146.00000     1.00000     4.00000
+                     eaenv_n         60     2.36667     1.19273   142.00000     1.00000     4.00000
+                     eaexi_n         60     2.45000     1.04840   147.00000     1.00000     4.00000
+                     eafam_n         60     3.06667     1.35129   184.00000     1.00000     5.00000
+                     ealati_n        60     2.41667     1.10916   145.00000     1.00000     4.00000
+                     eairre_n        60     2.51667     1.12734   151.00000     1.00000     4.00000
+                     eapeur_n        60     2.33333     1.11487   140.00000     1.00000     4.00000
+
+
+                                               Pearson Correlation Coefficients, N = 60
+                                                     Prob > |r| under H0: Rho=0
+
+              eabrui_n       eacol_n      eadepl_n       eaenv_n       eaexi_n       eafam_n      ealati_n      eairre_n      eapeur_n
+
+eabrui_n       1.00000       0.11264      -0.02398      -0.22068       0.19254       0.02050      -0.03122      -0.04652       0.00444
+                              0.3915        0.8557        0.0902        0.1405        0.8764        0.8128        0.7241        0.9732
+
+eacol_n        0.11264       1.00000      -0.02288      -0.11875       0.18007      -0.05489      -0.06847       0.17516      -0.04601
+                0.3915                      0.8622        0.3662        0.1686        0.6770        0.6032        0.1807        0.7271
+
+eadepl_n      -0.02398      -0.02288       1.00000      -0.05577      -0.02379      -0.04054      -0.03748      -0.03167       0.20179
+                0.8557        0.8622                      0.6721        0.8568        0.7585        0.7762        0.8102        0.1221
+
+eaenv_n       -0.22068      -0.11875      -0.05577       1.00000      -0.06642       0.01612       0.06192      -0.05504      -0.00425
+                0.0902        0.3662        0.6721                      0.6141        0.9027        0.6383        0.6762        0.9743
+
+eaexi_n        0.19254       0.18007      -0.02379      -0.06642       1.00000      -0.15314      -0.09110      -0.01362      -0.15951
+                0.1405        0.1686        0.8568        0.6141                      0.2427        0.4888        0.9177        0.2235
+
+eafam_n        0.02050      -0.05489      -0.04054       0.01612      -0.15314       1.00000      -0.06408      -0.12313      -0.13876
+                0.8764        0.6770        0.7585        0.9027        0.2427                      0.6267        0.3486        0.2904
+
+ealati_n      -0.03122      -0.06847      -0.03748       0.06192      -0.09110      -0.06408       1.00000      -0.18864       0.00914
+                0.8128        0.6032        0.7762        0.6383        0.4888        0.6267                      0.1489        0.9448
+
+eairre_n      -0.04652       0.17516      -0.03167      -0.05504      -0.01362      -0.12313      -0.18864       1.00000       0.02248
+                0.7241        0.1807        0.8102        0.6762        0.9177        0.3486        0.1489                      0.8647
+
+eapeur_n       0.00444      -0.04601       0.20179      -0.00425      -0.15951      -0.13876       0.00914       0.02248       1.00000
+                0.9732        0.7271        0.1221        0.9743        0.2235        0.2904        0.9448        0.8647
+                                                   The Jenner System                15:50 Sunday, December 6, 2026     6
+
+                                                  The PHREG Procedure
+                                                   Model Information       
+
+                                            Data Set            WORK.NUM   
+                                            Dependent Variable  duree_handi
+                                            Censoring Variable  HANDI      
+                                            Censoring Value(s)  0          
+                                            Ties Handling       BRESLOW    
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                       Class Level Information for Random Effects                                       
+
+Class        Levels  Values                                                                                             
+---------  --------  ---------------------------------------------------------------------------------------------------
+ident_ind        60  1001 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1018 1019 1020
+                     1021 1022 1023 1024 1025 1026 1027 1028 1029 1030 1031 1032 1033 1034 1035 1036 1037 1038 1039 1040
+                     1041 1042 1043 1044 1045 1046 1047 1048 1049 1050 1051 1052 1053 1054 1055 1056 1057 1058 1059 1060
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        50        10             16.67
+
+                                                  Convergence Status               
+
+                                    Convergence criterion (PCONV=0.0001) satisfied.
+
+                                         Testing Global Null Hypothesis: BETA=0                   
+
+                      Test      Chi-Square        DF  Pr > ChiSq  Adjusted DF  Adjusted Pr > ChiSq
+                      --------  ----------  --------  ----------  -----------  -------------------
+                      Wald         30.4253        20      0.0632      20.0000               0.0632
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm   Estimate
+                                             ---------  --------
+                                             ident_ind    0.0000
+
+                                                      Type 3 Tests                                        
+
+              Effect               Wald Chi-Square        DF  Pr > ChiSq  Adjusted DF  Adjusted Pr > ChiSq
+              -------------------  ---------------  --------  ----------  -----------  -------------------
+              eabrui_n                      4.0893         1      0.0432       1.0000               0.0432
+              eacol_n                       4.0370         1      0.0445       1.0000               0.0445
+              eadepl_n                      0.6302         1      0.4273       1.0000               0.4273
+              eaenv_n                       0.2355         1      0.6275       1.0000               0.6275
+              eaexi_n                       1.7965         1      0.1801       1.0000               0.1801
+              eafam_n                       2.1162         1      0.1457       1.0000               0.1457
+              ealati_n                      0.2307         1      0.6310       1.0000               0.6310
+              eairre_n                      4.2244         1      0.0398       1.0000               0.0398
+              eapeur_n                      0.1820         1      0.6696       1.0000               0.6696
+              fnivdip_n                     0.0424         1      0.8368       1.0000               0.8368
+              fsitua_n                      0.3442         1      0.5574       1.0000               0.5574
+              sexenq_n                      0.0595         1      0.8073       1.0000               0.8073
+              sq3g_n                        1.6726         1      0.1959       1.0000               0.1959
+              agenq                         0.2767         1      0.5989       1.0000               0.5989
+              fnelev                        2.7827         1      0.0953       1.0000               0.0953
+              zremen                        0.1170         1      0.7323       1.0000               0.7323
+              zspo_1                        6.8743         1      0.0087       1.0000               0.0087
+              activite_stimu                0.9995         1      0.3174       1.0000               0.3174
+              maladies_chroniques           0.2249         1      0.6353       1.0000               0.6353
+              duree_chomage                 1.5676         1      0.2106       1.0000               0.2106
+              ident_ind                     0.0000                             0.0000               <.0001
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                  DF    Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+            -------------------  --------  ----------  --------------  ----------  ----------  ------------
+            eabrui_n                    1    -0.34418         0.17020      4.0893      0.0432         0.709
+            eacol_n                     1    -0.36102         0.17968      4.0370      0.0445         0.697
+            eadepl_n                    1    -0.10953         0.13797      0.6302      0.4273         0.896
+            eaenv_n                     1     0.07569         0.15597      0.2355      0.6275         1.079
+            eaexi_n                     1     0.25201         0.18802      1.7965      0.1801         1.287
+            eafam_n                     1    -0.20697         0.14228      2.1162      0.1457         0.813
+            ealati_n                    1    -0.08022         0.16701      0.2307      0.6310         0.923
+            eairre_n                    1     0.51318         0.24968      4.2244      0.0398         1.671
+            eapeur_n                    1    -0.07219         0.16920      0.1820      0.6696         0.930
+            fnivdip_n                   1     0.04436         0.21538      0.0424      0.8368         1.045
+            fsitua_n                    1     0.12914         0.22012      0.3442      0.5574         1.138
+            sexenq_n                    1     0.10532         0.43188      0.0595      0.8073         1.111
+            sq3g_n                      1    -0.44640         0.34517      1.6726      0.1959         0.640
+            agenq                       1    -0.01233         0.02343      0.2767      0.5989         0.988
+            fnelev                      1     0.24659         0.14782      2.7827      0.0953         1.280
+            zremen                      1  -0.0001333       0.0003895      0.1170      0.7323         1.000
+            zspo_1                      1     1.68783         0.64374      6.8743      0.0087         5.408
+            activite_stimu              1    -0.38782         0.38792      0.9995      0.3174         0.679
+            maladies_chroniques         1    -0.36817         0.77627      0.2249      0.6353         0.692
+            duree_chomage               1     0.20831         0.16638      1.5676      0.2106         1.232
+
+                                              Hazard Ratios for eabrui_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              eabrui_n Unit=1           0.709         0.508         0.989
+
+                                               Hazard Ratios for eacol_n                 
+
+                                                               95% Wald Confidence Limits
+                               Description     Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               eacol_n Unit=1           0.697         0.490         0.991
+
+                                              Hazard Ratios for eadepl_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              eadepl_n Unit=1           0.896         0.684         1.175
+
+                                               Hazard Ratios for eaenv_n                 
+
+                                                               95% Wald Confidence Limits
+                               Description     Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               eaenv_n Unit=1           1.079         0.795         1.464
+
+                                               Hazard Ratios for eaexi_n                 
+
+                                                               95% Wald Confidence Limits
+                               Description     Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               eaexi_n Unit=1           1.287         0.890         1.860
+
+                                               Hazard Ratios for eafam_n                 
+
+                                                               95% Wald Confidence Limits
+                               Description     Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               eafam_n Unit=1           0.813         0.615         1.075
+
+                                              Hazard Ratios for ealati_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              ealati_n Unit=1           0.923         0.665         1.280
+
+                                              Hazard Ratios for eairre_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              eairre_n Unit=1           1.671         1.024         2.725
+
+                                              Hazard Ratios for eapeur_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              eapeur_n Unit=1           0.930         0.668         1.296
+
+                                              Hazard Ratios for fnivdip_n                 
+
+                                                                95% Wald Confidence Limits
+                              Description       Point Estimate                            
+                              ----------------  --------------  ------------  ------------
+                              fnivdip_n Unit=1           1.045         0.685         1.594
+
+                                              Hazard Ratios for fsitua_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              fsitua_n Unit=1           1.138         0.739         1.752
+
+                                              Hazard Ratios for sexenq_n                 
+
+                                                               95% Wald Confidence Limits
+                              Description      Point Estimate                            
+                              ---------------  --------------  ------------  ------------
+                              sexenq_n Unit=1           1.111         0.477         2.590
+
+                                               Hazard Ratios for sq3g_n                 
+
+                                                              95% Wald Confidence Limits
+                               Description    Point Estimate                            
+                               -------------  --------------  ------------  ------------
+                               sq3g_n Unit=1           0.640         0.325         1.259
+
+                                                Hazard Ratios for agenq                 
+
+                                                              95% Wald Confidence Limits
+                                Description   Point Estimate                            
+                                ------------  --------------  ------------  ------------
+                                agenq Unit=1           0.988         0.943         1.034
+
+                                            Hazard Ratios for duree_chomage                 
+
+                                                                  95% Wald Confidence Limits
+                            Description           Point Estimate                            
+                            --------------------  --------------  ------------  ------------
+                            duree_chomage Unit=1           1.232         0.889         1.706
+
+                                               Hazard Ratios for fnelev                 
+
+                                                              95% Wald Confidence Limits
+                               Description    Point Estimate                            
+                               -------------  --------------  ------------  ------------
+                               fnelev Unit=1           1.280         0.958         1.710
+
+                                               Hazard Ratios for zremen                 
+
+                                                              95% Wald Confidence Limits
+                               Description    Point Estimate                            
+                               -------------  --------------  ------------  ------------
+                               zremen Unit=1           1.000         0.999         1.001
+
+                                               Hazard Ratios for zspo_1                 
+
+                                                              95% Wald Confidence Limits
+                               Description    Point Estimate                            
+                               -------------  --------------  ------------  ------------
+                               zspo_1 Unit=1           5.408         1.531        19.097
+
+                                           Hazard Ratios for activite_stimu                 
+
+                                                                  95% Wald Confidence Limits
+                           Description            Point Estimate                            
+                           ---------------------  --------------  ------------  ------------
+                           activite_stimu Unit=1           0.679         0.317         1.451
+
+                                         Hazard Ratios for maladies_chroniques                 
+
+                                                                     95% Wald Confidence Limits
+                         Description                 Point Estimate                            
+                         --------------------------  --------------  ------------  ------------
+                         maladies_chroniques Unit=1           0.692         0.151         3.169
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sip_disability_duration",
+  "source_file": "CODE.sas",
+  "source_blob_sha": "dc16b30b241d302cc2d8537295030d59e95fbd59",
+  "source_commit": "2fbc383346458b02a7cad246d2d2c414f1f4286c",
+  "notes": "CODE.sas byte-identical; autoexec builds a 60-row simulated stand-in for microqua.SIP06 (binary sas7bdat) with the same column names"
+}
